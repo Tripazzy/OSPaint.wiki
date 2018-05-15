@@ -1,1 +1,2 @@
 <h1>Welcome to the OSPaint wiki!</h1>
+<p>OSPaint is an Open Source image editor made in Java. It will contain everything you need to draw. That's about all I can say about it. It's nothing special.</p>
